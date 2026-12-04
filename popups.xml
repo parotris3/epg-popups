@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="MultiPopUps FullDesc 03/12/2026 23:53">
+<tv generator-info-name="MultiPopUps FullDesc 04/12/2026 13:02">
   <channel id="M+ Thriller">
     <display-name>M+ Thriller</display-name>
     <icon src="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MTHRI"/>
@@ -92,7 +92,7 @@
 · Productora: BKStudios, Fearless Minds</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4351973?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261204174600 +0100" stop="20261204195500 +0100" channel="M+ Thriller">
+  <programme start="20261204174600 +0100" stop="20261204195800 +0100" channel="M+ Thriller">
     <title lang="es">Puñales por la espalda (2019)</title>
     <desc lang="es">Thriller | No recomendado para menores de doce años | *3.5/5
 · Marta, enfermera del gran autor de novela negra Harlan Thrombey, lo encuentra muerto al subirle el desayuno. Una semana después, Marta y los miembros de la familia del difunto son convocados para declarar qué pasó en las horas previas a su muerte.
@@ -105,7 +105,7 @@
 · Productora: Lionsgate, Media Rights Capital (MRC)</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4089158?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261204195500 +0100" stop="20261204215200 +0100" channel="M+ Thriller">
+  <programme start="20261204195800 +0100" stop="20261204215400 +0100" channel="M+ Thriller">
     <title lang="es">Operación U.N.C.L.E. (2015)</title>
     <desc lang="es">Acción | No recomendado para menores de dieciséis años | *3.7/5
 · Berlín, 1963. El agente secreto estadounidense Napoleon Solo cruza a Berlín Oriental buscando a Gaby, la hija de un prestigioso científico alemán.
@@ -118,7 +118,7 @@
 · Productora: Warner Bros, RatPac-Dune Entertainment, Wigram Productions</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3878156?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261204215200 +0100" stop="20261204220000 +0100" channel="M+ Thriller">
+  <programme start="20261204215400 +0100" stop="20261204220000 +0100" channel="M+ Thriller">
     <title lang="es">La Unidad (extras) (T2): Ep.4 La acción (2022)</title>
     <desc lang="es">Making of | No recomendado para menores de dieciocho años | *3.1/5
 · Los nuevos episodios cuentan con escenas de acción espectaculares, algunas con más de 30 especialistas, y efectos especiales muy cuidados. Sus responsables explican cómo han abordado las secuencias más complejas.
@@ -649,7 +649,7 @@
 · Héctor de Miguel reúne a ocho grandes humoristas para revelar sus experiencias más divertidas y surrealistas encima de un escenario y fuera de él. Anécdotas 100% reales que descubren la cara menos conocida de la vida de un cómico.
 · País: España
 · Presenta: Héctor de Miguel</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4520775?od[]=Z1V:MORIG3_V"/>
+    <icon src="https://www.movistarplus.es/recorte/r/caratula5/no-disp-vert-fuera-catalogo"/>
   </programme>
   <programme start="20261204220000 +0100" stop="20261204233100 +0100" channel="M+ Navidad">
     <title lang="es">Los Muértimer (2025)</title>
@@ -770,7 +770,7 @@
   </programme>
   <programme start="20261205115000 +0100" stop="20261205124000 +0100" channel="M+ Navidad">
     <title lang="es">Los Hardacre (T2): Ep.1  (2026)</title>
-    <desc lang="es">Comedia dramática | No recomendado para menores de doce años | *3.1/5
+    <desc lang="es">Comedia dramática | No recomendado para menores de doce años | *3.0/5
 · La familia Hardacre afronta una nueva etapa marcada por la llegada de la electricidad y los cambios sociales. Mientras Mary se vuelca en la educación para adultos y Sam busca oportunidades para hacer crecer el negocio familiar en plena recesión.
 · País: R.U
 · Director: Rachel Carey, Kieron J. Walsh
@@ -783,7 +783,7 @@
 · Héctor de Miguel reúne a ocho grandes humoristas para revelar sus experiencias más divertidas y surrealistas encima de un escenario y fuera de él. Anécdotas 100% reales que descubren la cara menos conocida de la vida de un cómico.
 · País: España
 · Presenta: Héctor de Miguel</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4520775?od[]=Z1V:MORIG3_V"/>
+    <icon src="https://www.movistarplus.es/recorte/r/caratula5/no-disp-vert-fuera-catalogo"/>
   </programme>
   <programme start="20261205135100 +0100" stop="20261205154800 +0100" channel="M+ Navidad">
     <title lang="es">Cuento de invierno (2014)</title>
