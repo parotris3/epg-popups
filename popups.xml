@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="MultiPopUps FullDesc 15/12/2026 18:26">
+<tv generator-info-name="MultiPopUps FullDesc 16/12/2026 11:05">
   <channel id="M+ Thriller">
     <display-name>M+ Thriller</display-name>
     <icon src="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MTHRI"/>
@@ -8,175 +8,6 @@
     <display-name>M+ Navidad</display-name>
     <icon src="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MNAVID"/>
   </channel>
-  <programme start="20261215050800 +0100" stop="20261215061800 +0100" channel="M+ Thriller">
-    <title lang="es">Testigo accidental (1952)</title>
-    <desc lang="es">Thriller | No recomendado para menores de doce años | *3.3/5
-· Un duro detective debe proteger a la viuda de un chantajista que viaja hasta la Costa Oeste para testificar en un juicio.
-· País: EE.UU y Países Bajos
-· Director: Richard Fleischer
-· Reparto: Charles McGraw, Marie Windsor, Jacqueline White, Don Beddoe, Gordon Gebert
-· Guion: Earl Felton,Martin Goldsmith,Jack Leonard
-· Productora: RKO Radio Pictures Inc</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3886480?od[]=Z1V:MM3_V"/>
-  </programme>
-  <programme start="20261215061800 +0100" stop="20261215080000 +0100" channel="M+ Thriller">
-    <title lang="es">Black Phone (2021)</title>
-    <desc lang="es">Terror | No recomendado para menores de dieciséis años | *3.6/5
-· En la década de 1970, en un pequeño pueblo de Colorado, varios chicos han desaparecido a manos de El captor. Su última víctima es el adolescente Finney Shaw, encerrado en un sótano junto a un teléfono negro desconectado.
-· País: EE.UU
-· Director: Scott Derrickson
-· Reparto: Ethan Hawke, Mason Thames, Madeleine McGraw, Jeremy Davies, James Ransone, E. Roger Mitchell, Troy Rudeseal
-· Guion: Scott Derrickson,C. Robert Cargill
-· Música: Mark Korven
-· Producción: Jason Blum, Scott Derrickson, C. Robert Cargill
-· Productora: Blumhouse Productions, Universal Pictures</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4042408?od[]=Z1V:MM3_V"/>
-  </programme>
-  <programme start="20261215080000 +0100" stop="20261215095800 +0100" channel="M+ Thriller">
-    <title lang="es">Hunter (1986)</title>
-    <desc lang="es">Thriller | No recomendado para menores de dieciocho años | *2.8/5
-· Un asesino en serie mata una familia cada vez que hay luna llena. La policía y el FBI no tienen ni una sola pista sobre este criminal así que recurren a Will Graham, un agente del FBI que capturó al mismísimo Doctor Hannibal Lecter.
-· País: EE.UU
-· Director: Michael Mann
-· Reparto: Kim Greist, Joan Allen, William Petersen, Stephen Lang, Dan Butler, Dennis Farina
-· Guion: Michael Mann
-· Música: Klaus Schulze, Michel Rubini
-· Productora: De Laurentiis Entertainment Group (DEG), Red Dragon Productions S.A.</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4087243?od[]=Z1V:MM3_V"/>
-  </programme>
-  <programme start="20261215095800 +0100" stop="20261215114100 +0100" channel="M+ Thriller">
-    <title lang="es">Deep Blue Sea (1999)</title>
-    <desc lang="es">Terror | No recomendado para menores de dieciséis años | *3.4/5
-· La científica Susan McAllester en su búsqueda de una cura para el alzhéimer, experimenta en una plataforma marina con tres tiburones mako, una de las máquinas de matar más rápida y perfecta de la naturaleza.
-· País: EE.UU y México
-· Director: Renny Harlin
-· Reparto: Saffron Burrows, Thomas Jane, Samuel L. Jackson, LL Cool J, Michael Rapaport, Stellan Skarsgård, Jacqueline McKenzie
-· Guion: Duncan Kennedy,Donna Powers,Wayne Powers
-· Música: Trevor Rabin
-· Producción: Akiva Goldsman, Tony Ludwig, Alan Riche
-· Productora: Warner Bros, Village Roadshow Pictures, Riche-Ludwig Productions</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4470647?od[]=Z1V:MM3_V"/>
-  </programme>
-  <programme start="20261215114100 +0100" stop="20261215131800 +0100" channel="M+ Thriller">
-    <title lang="es">Plan de vuelo: Desaparecida (2005)</title>
-    <desc lang="es">Thriller | No recomendado para menores de dieciséis años | *3.3/5
-· Kyle Pratt viaja a bordo del gigantesco avión E-474 que ella misma diseñó. Su hija Julia, de seis años, desaparece.
-· País: EE.UU
-· Director: Robert Schwentke
-· Reparto: Jodie Foster, Peter Sarsgaard, Sean Bean, Kate Beahan, Michael Irby
-· Guion: Peter A Dowling,Billy Ray
-· Música: James Horner
-· Producción: Brian Grazer
-· Productora: Touchstone Pictures, Imagine Entertainment</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4497483?od[]=Z1V:MM3_V"/>
-  </programme>
-  <programme start="20261215131800 +0100" stop="20261215151900 +0100" channel="M+ Thriller">
-    <title lang="es">No es país para viejos (2007)</title>
-    <desc lang="es">Thriller | No recomendado para menores de dieciocho años | *3.4/5
-· Texas, 1980. Un cazador, que ha encontrado un cargamento de heroína y dos millones de dólares en medio de un río de sangre, tiene la tentación de quedarse con el dinero y, sin percibir el peligro, huye con el botín.
-· País: EE.UU
-· Director: Joel Coen, Ethan Coen
-· Reparto: Tommy Lee Jones, Javier Bardem, Josh Brolin, Woody Harrelson, Kelly MacDonald, Garret Dillahunt, Tess Harper, Barry Corbin, Beth Grant, Stephen Root, Caleb Landry Jones, Rodger Boyce
-· Guion: Ethan Coen y Joel Coen,Joel Coen,Ethan Coen
-· Música: Carter Burwell
-· Producción: Scott Rudin, Ethan Coen y Joel Coen, Joel Coen, Ethan Coen
-· Productora: Miramax Films, Scott Rudin Productions, Paramount Vantage, Mike Zoss Productions</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4015448?od[]=Z1V:MM3_V"/>
-  </programme>
-  <programme start="20261215151900 +0100" stop="20261215174400 +0100" channel="M+ Thriller">
-    <title lang="es">Origen (2010)</title>
-    <desc lang="es">Ciencia ficción | No recomendado para menores de doce años | *4.0/5
-· Dom Cobb es un ladrón hábil, experto en el arte de apropiarse, durante el estado de sueño, de los secretos del subconsciente ajeno.
-· País: EE.UU y R.U
-· Director: Christopher Nolan
-· Reparto: Leonardo DiCaprio, Joseph Gordon-Levitt, Elliot Page, Tom Hardy, Ken Watanabe, Cillian Murphy, Tom Berenger, Marion Cotillard, Pete Postlethwaite, Michael Caine, Lukas Haas
-· Guion: Christopher Nolan
-· Música: Hans Zimmer
-· Productora: Legendary Pictures</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4057222?od[]=Z1V:MM3_V"/>
-  </programme>
-  <programme start="20261215174400 +0100" stop="20261215195400 +0100" channel="M+ Thriller">
-    <title lang="es">The King's Man: La primera misión (2021)</title>
-    <desc lang="es">Acción | No recomendado para menores de dieciséis años | *3.1/5
-· Ambientada durante la Primera Guerra Mundial, &quot;The King's Man: La primera misión&quot; cuenta el apasionante origen de Kingsman, la primera agencia de inteligencia independiente.
-· País: EE.UU y R.U
-· Director: Matthew Vaughn
-· Reparto: Ralph Fiennes, Gemma Arterton, Rhys Ifans, Matthew Goode, Djimon Hounsou, Tom Hollander, Harris Dickinson, Daniel Brühl, Charles Dance
-· Guion: Matthew Vaughn,Karl Gajdusek
-· Música: Dominic Lewis, Matthew Margeson
-· Productora: 20th Century Studios, Marv Films, Marv Studios</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3993069?od[]=Z1V:MM3_V"/>
-  </programme>
-  <programme start="20261215195400 +0100" stop="20261215205500 +0100" channel="M+ Thriller">
-    <title lang="es">Vigil (T3): Ep.3  (2026)</title>
-    <desc lang="es">Policíaca | No recomendado para menores de dieciséis años | *3.1/5
-· Una muerte en la estación deja a Kirsten bajo sospecha. Amy acude en su ayuda y ambas investigan a quienes se encuentran en la base para demostrar su inocencia, mientras nuevas pistas sugieren que la explicación del crimen podría estar muy cerca.
-· País: R.U
-· Director: Andy de Emmony, Joss Agnew
-· Reparto: Suranne Jones, Rose Leslie, Dominic Mafham, Jeppe Beck Laursen, Naomi Yang, Eric Godon
-· Guion: Tom Edge</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratulaH/F4503414?od[]=Z1H:MM3_H"/>
-  </programme>
-  <programme start="20261215205500 +0100" stop="20261215220000 +0100" channel="M+ Thriller">
-    <title lang="es">Vigil (T3): Ep.4  (2026)</title>
-    <desc lang="es">Policíaca | No recomendado para menores de dieciséis años | *2.5/5
-· Henrik y Kirsten estrechan el cerco sobre Jia mientras Amy intenta alcanzarlos. Las tensiones y las alianzas cambian rápidamente y, con una tormenta aproximándose, el entorno de Svalbard añade un nuevo peligro a una investigación cada vez más complicada.
-· País: R.U
-· Director: Andy de Emmony, Joss Agnew
-· Reparto: Suranne Jones, Rose Leslie, Dominic Mafham, Jeppe Beck Laursen, Naomi Yang, Eric Godon
-· Guion: Tom Edge</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratulaH/F4503476?od[]=Z1H:MM3_H"/>
-  </programme>
-  <programme start="20261215220000 +0100" stop="20261215234100 +0100" channel="M+ Thriller">
-    <title lang="es">Sospecha (1941)</title>
-    <desc lang="es">Thriller | No recomendado para menores de doce años | *3.4/5
-· La hija de un millonario, Line McLainland, conoce a un atractivo 'playboy' sin dinero y se enamora de él. Poco después se casan.
-· País: EE.UU
-· Director: Alfred Hitchcock
-· Reparto: Joan Fontaine, Cary Grant, Auriol Lee, Cedric Hardwicke, Nigel Bruce, Dame May Whitty, Heather Angel, Leo G. Carroll, Isabel Jeans, Reginald Sheffield
-· Guion: Joan Harrison,Samson Raphaelson,Alma Reville
-· Música: Franz Waxman
-· Producción: Alfred Hitchcock
-· Productora: RKO Radio Pictures Inc, RKO Radio Pictures, Harry E. Edington</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4074811?od[]=Z1V:MM3_V"/>
-  </programme>
-  <programme start="20261215234100 +0100" stop="20261216011600 +0100" channel="M+ Thriller">
-    <title lang="es">La perversa señora Ward (1971)</title>
-    <desc lang="es">Thriller | No recomendado para menores de dieciocho años | *3.0/5
-· Una mujer corre peligro de caer, víctima de un asesino psicótico, que asola los canales de Venecia. Como sospechosos se encuentran su ex marido, su ex amante y su amante actual.
-· País: España e Italia
-· Director: Sergio Martino
-· Reparto: George Hilton, Edwige Fenech, Manuel Gil, Carlo Alighiero
-· Guion: Eduardo Manzanos,Ernesto Gastaldi,Vittorio Caronia
-· Música: Nora Orlandi
-· Productora: Copercines, Cooperativa Cinematográfica, Devon Film</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4078676?od[]=Z1V:MM3_V"/>
-  </programme>
-  <programme start="20261215011600 +0100" stop="20261215025400 +0100" channel="M+ Thriller">
-    <title lang="es">La plaga (2025)</title>
-    <desc lang="es">Thriller | No recomendado para menores de dieciséis años | *2.8/5
-· En un campamento masculino de waterpolo, Ben, un chico de 12 años con ansiedad social, intenta encajar cuando una cruel tradición señala a un compañero como portador de 'la plaga'. Pronto dudará de si todo es una broma o algo más real y peligroso.
-· País: Australia, EE.UU, Emiratos Árabes Unidos y Rumanía
-· Director: Charlie Polinger
-· Reparto: Joel Edgerton, Everett Blunck, Kayo Martin, Kenny Rasmussen
-· Guion: Charlie Polinger
-· Música: Johan Lenox
-· Producción: Lizzie Shapiro, Joel Edgerton, Roy Lee, Vindhya Sagar, Steven Schneider, Lucy McKendrick
-· Productora: Spooky Pictures, The Space Program</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4485673?od[]=Z1V:MM3_V"/>
-  </programme>
-  <programme start="20261215025400 +0100" stop="20261215043100 +0100" channel="M+ Thriller">
-    <title lang="es">Novia a la fuerza (2025)</title>
-    <desc lang="es">Thriller | No recomendado para menores de dieciocho años | *3.0/5
-· En Los Ángeles durante los años 90, una estrella del pop queda atrapada en su casa cuando un acosador escapa de un centro psiquiátrico y pretende obligarla a celebrar la boda que lleva años imaginando. Su novio y su guardaespaldas intentarán detenerlo.
-· País: EE.UU
-· Director: Jimmy Warden
-· Reparto: Samara Weaving, Ray Nicholson, Eric Dane, Jimmie Fails, Alba Baptista, Catherine Lough Haggquist, Terence Kelly, Chris Shields
-· Guion: Jimmy Warden
-· Música: Mondo Boys
-· Producción: Tom Ackerley, Brian Duffield, Hadeel Reda</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4495680?od[]=Z1V:MM3_V"/>
-  </programme>
   <programme start="20261216043100 +0100" stop="20261216063200 +0100" channel="M+ Thriller">
     <title lang="es">El hombre invisible (2020)</title>
     <desc lang="es">Thriller | No recomendado para menores de dieciséis años | *3.6/5
@@ -253,7 +84,7 @@
 · Guion: Kleber Mendonça Filho</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4475668?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261216151800 +0100" stop="20261216174200 +0100" channel="M+ Thriller">
+  <programme start="20261216151800 +0100" stop="20261216174100 +0100" channel="M+ Thriller">
     <title lang="es">El libro negro (2006)</title>
     <desc lang="es">Thriller | No recomendado para menores de dieciséis años | *3.5/5
 · Tras la ejecución de su familia a manos de los nazis, una joven judía se une a la resistencia que lucha contra la ocupación en Holanda. Su misión será infiltrarse en el cuartel general nazi, seduciendo a un alto oficial alemán para obtener información.
@@ -266,7 +97,7 @@
 · Productora: Graham Begg, Teun Hilte, San Fu Maltha, Jens Meurer, Jos van der Linden, Frans van Gestel</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4086591?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261216174200 +0100" stop="20261216195300 +0100" channel="M+ Thriller">
+  <programme start="20261216174100 +0100" stop="20261216195200 +0100" channel="M+ Thriller">
     <title lang="es">Todos los hombres del presidente (1976)</title>
     <desc lang="es">Thriller | No recomendado para menores de dieciocho años | *3.4/5
 · Un robo aparentemente ordinario en el edificio de apartamentos Watergate, de Washington D.C. en 1972, desencadena una tormenta periodística que concluirá con la dimisión del presidente Richard Nixon.
@@ -279,7 +110,7 @@
 · Productora: Warner Bros, Wildwood</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4101081?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261216195300 +0100" stop="20261216205500 +0100" channel="M+ Thriller">
+  <programme start="20261216195200 +0100" stop="20261216205400 +0100" channel="M+ Thriller">
     <title lang="es">Vigil (T3): Ep.5  (2026)</title>
     <desc lang="es">Policíaca | No recomendado para menores de dieciséis años | *2.9/5
 · El descubrimiento de Jia cambia la dimensión del caso. Amy y Kirsten emprenden una arriesgada misión de rescate mientras distintos adversarios convergen en Svalbard y las lealtades se vuelven cada vez más difíciles de distinguir.
@@ -289,7 +120,7 @@
 · Guion: Tom Edge</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratulaH/F4503483?od[]=Z1H:MM3_H"/>
   </programme>
-  <programme start="20261216205500 +0100" stop="20261216220000 +0100" channel="M+ Thriller">
+  <programme start="20261216205400 +0100" stop="20261216220000 +0100" channel="M+ Thriller">
     <title lang="es">Vigil (T3): Ep.6  (2026)</title>
     <desc lang="es">Policíaca | No recomendado para menores de dieciséis años | *3.1/5
 · Final de temporada. De regreso en Escocia, Amy y Kirsten descubren que la amenaza las ha seguido hasta casa. Amy acaba en el lado equivocado de la ley y Kirsten arriesga su seguridad para ayudarla a desenmascarar una peligrosa conspiración.
@@ -299,7 +130,7 @@
 · Guion: Tom Edge</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratulaH/F4503465?od[]=Z1H:MM3_H"/>
   </programme>
-  <programme start="20261216220000 +0100" stop="20261217000400 +0100" channel="M+ Thriller">
+  <programme start="20261216220000 +0100" stop="20261217000300 +0100" channel="M+ Thriller">
     <title lang="es">The Town: Ciudad de ladrones (2010)</title>
     <desc lang="es">Thriller | No recomendado para menores de doce años | *3.4/5
 · Doug, un atracador de bancos, debe controlar sus sentimientos por Claire, la directora de uno de los bancos que atracó. A la vez intenta esquivar al agente Frawley que le sigue los pasos
@@ -312,7 +143,7 @@
 · Productora: Thunder Road Pictures, Warner Bros. Pictures, GK Films, Legendary Pictures</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3695432?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261216000400 +0100" stop="20261216020300 +0100" channel="M+ Thriller">
+  <programme start="20261216000300 +0100" stop="20261216020400 +0100" channel="M+ Thriller">
     <title lang="es">Hotel Bombay (2018)</title>
     <desc lang="es">Drama | No recomendado para menores de dieciséis años | *3.3/5
 · 2008; Bombay, India. Un grupo de fanáticos prepara un devastador atentado en la ciudad.
@@ -325,7 +156,7 @@
 · Productora: Screen Australia, Thunder Road Pictures, Natalya Pavchinskaya, Gary Ellis, Wei Jiang, Coproducción Australia - Estados Unidos - India, Hamilton and Electric Pictures Production</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3801425?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261216020300 +0100" stop="20261216035300 +0100" channel="M+ Thriller">
+  <programme start="20261216020400 +0100" stop="20261216035400 +0100" channel="M+ Thriller">
     <title lang="es">Celda 211 (2009)</title>
     <desc lang="es">Acción | No recomendado para menores de dieciocho años | *3.8/5
 · Juan, funcionario de prisiones, se presenta en su nuevo destino un día antes de su incorporación oficial. Allí sufre un accidente minutos antes de que se desencadene un motín en el sector de los FIES, los presos más temidos y peligrosos.
@@ -338,7 +169,7 @@
 · Productora: Canal+ España, Morena Films S.L, Telecinco Cinema, Vaca Films</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4031697?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261216035300 +0100" stop="20261216054400 +0100" channel="M+ Thriller">
+  <programme start="20261216035400 +0100" stop="20261216054500 +0100" channel="M+ Thriller">
     <title lang="es">Ahora me ves 3 (2025)</title>
     <desc lang="es">Thriller | No recomendado para menores de siete años | *3.2/5
 · Los Cuatro Jinetes regresan junto a una nueva generación de ilusionistas en una extraordinaria aventura que contiene giros asombrosos, sorpresas alucinantes y trucos de magia nunca vistos en la gran pantalla.
@@ -351,7 +182,7 @@
 · Productora: Lionsgate, Summit Entertainment, Media Capital Technologies</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4457608?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261217054400 +0100" stop="20261217073300 +0100" channel="M+ Thriller">
+  <programme start="20261217054500 +0100" stop="20261217073400 +0100" channel="M+ Thriller">
     <title lang="es">Latidos en la oscuridad (2018)</title>
     <desc lang="es">Thriller | No recomendado para menores de dieciséis años | *3.2/5
 · Sean y Derek son dos jóvenes que trabajan de aparcacoches, pero en realidad es una tapadera para robar. Todo va bien hasta que en una de las casas dan con una mujer que está secuestrada.
@@ -363,7 +194,7 @@
 · Productora: Electric Entertainment, Global Pictures Media</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3932852?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261217073300 +0100" stop="20261217083000 +0100" channel="M+ Thriller">
+  <programme start="20261217073400 +0100" stop="20261217083300 +0100" channel="M+ Thriller">
     <title lang="es">Terminator: la saga contra las máquinas (2026)</title>
     <desc lang="es">Documental cine | Apto para todos los públicos | *3.7/5
 · Documental que recorre la historia de  la saga Terminator, su legado en el cine y en la cultura popular. Un debate visionario sobre la inteligencia artificial con especial atención al personaje de Sarah Connor, convertida en un símbolo feminista.
@@ -371,7 +202,7 @@
 · Director: Antoine Coursat</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4502481?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261217083000 +0100" stop="20261217102300 +0100" channel="M+ Thriller">
+  <programme start="20261217083300 +0100" stop="20261217102800 +0100" channel="M+ Thriller">
     <title lang="es">Subsuelo (2025)</title>
     <desc lang="es">Thriller | No recomendado para menores de dieciséis años | *3.0/5
 · Eva y Fabián son dos hermanos mellizos a punto de cumplir la mayoría de edad. Una noche de verano se verán involucrados en un trágico accidente. Las circunstancias concretas son opacas y tan sólo parecen conocerlas ellos dos y su madre.
@@ -384,7 +215,7 @@
 · Productora: Blizzard Films, Cinekdoque, Kowalski Films, Movistar Plus+, Radio Televisión Española (RTVE)</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4458215?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261217102300 +0100" stop="20261217121000 +0100" channel="M+ Thriller">
+  <programme start="20261217102800 +0100" stop="20261217121600 +0100" channel="M+ Thriller">
     <title lang="es">Imperium (2016)</title>
     <desc lang="es">Thriller | No recomendado para menores de doce años | *3.0/5
 · Un joven agente del FBI trabaja encubierto para encontrar y detener a un grupo neo-nazi que cree en la supremacía blanca y  planea un ataque terrorista.
@@ -396,21 +227,21 @@
 · Productora: Grindstone Entertainment Group, Green-Light International, Sculptor Media, Atomic Features</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4488453?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261217121000 +0100" stop="20261217125900 +0100" channel="M+ Thriller">
+  <programme start="20261217121600 +0100" stop="20261217130500 +0100" channel="M+ Thriller">
     <title lang="es">Marihuana: Ep.1 (2026)</title>
     <desc lang="es">Sociedad | No recomendado para menores de dieciséis años | *2.9/5
 · Cataluña. Cuartel General de los Mossos d'Esquadra en Sabadell. Unos 600 agentes se preparan para ejecutar la mayor operación del año contra una organización criminal que está llegando a dominar un barrio entero de Girona a través de la violencia.
 · País: España</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4514102?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261217125900 +0100" stop="20261217135300 +0100" channel="M+ Thriller">
+  <programme start="20261217130500 +0100" stop="20261217135600 +0100" channel="M+ Thriller">
     <title lang="es">Marihuana: Ep.2 (2026)</title>
     <desc lang="es">Sociedad | No recomendado para menores de dieciséis años | *3.7/5
 · Granada, finales de marzo de 2026. En un chalé de la urbanización de Los Tablazos, las fuerzas de seguridad se encuentran una espectacular plantación de marihuana con la última tecnología custodiada por un solo jardinero a sueldo de la Mafia Albanesa.
 · País: España</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4514102?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261217135300 +0100" stop="20261217161100 +0100" channel="M+ Thriller">
+  <programme start="20261217135600 +0100" stop="20261217161400 +0100" channel="M+ Thriller">
     <title lang="es">Victoria (2015)</title>
     <desc lang="es">Thriller | No recomendado para menores de dieciséis años | *3.4/5
 · En el famoso barrio berlinés de Kreuzberg, la cámara es testigo durante dos horas de todo lo que le pasa a Victoria, una chica española que se acaba de mudar a Berlín.
@@ -421,7 +252,7 @@
 · Productora: Radical Media, Monkeyboy Productions</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4402802?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261217161100 +0100" stop="20261217180400 +0100" channel="M+ Thriller">
+  <programme start="20261217161400 +0100" stop="20261217180600 +0100" channel="M+ Thriller">
     <title lang="es">Métodos violentos (2025)</title>
     <desc lang="es">Thriller | No recomendado para menores de dieciocho años | *3.0/5
 · En las montañas Ozark, Lucas Frost lucha por dejar atrás la sombra de su familia criminal y forjar una vida tranquila con Emma, pero un violento robo cometido por su primo Eli amenaza con arrastrarle de nuevo a un mundo del que intenta escapar.
@@ -430,7 +261,7 @@
 · Reparto: Billy Magnussen, James Badge Dale, Kate Burton, Ray McKinnon, Alexandra Shipp, Nick Stahl, Jared Bankens, David Ury</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4478556?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261217180400 +0100" stop="20261217194100 +0100" channel="M+ Thriller">
+  <programme start="20261217180600 +0100" stop="20261217194300 +0100" channel="M+ Thriller">
     <title lang="es">Blindado (2025)</title>
     <desc lang="es">Thriller | No recomendado para menores de dieciséis años | *3.1/5
 · Un lujoso coche aparcado y con las puertas abiertas en el blanco fácil de Eddie Barrish, un hombre sin dinero que entra en él para robar. Pero cuando quiere salir, no puede. Está encerrado y el coche es una trampa.
@@ -443,7 +274,7 @@
 · Productora: The Avenue Entertainment</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4419993?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261217194100 +0100" stop="20261217215200 +0100" channel="M+ Thriller">
+  <programme start="20261217194300 +0100" stop="20261217215300 +0100" channel="M+ Thriller">
     <title lang="es">El nombre de la rosa (1986)</title>
     <desc lang="es">Thriller | No recomendado para menores de dieciséis años | *4.0/5
 · En el año del Señor de 1327, el monje franciscano y antiguo inquisidor Guillermo de Baskerville acude a una abadía benedictina del norte de Italia -famosa por su impresionante biblioteca- para intentar esclarecer la muerte de un joven miniaturista.
@@ -456,13 +287,13 @@
 · Productora: Zweites Deutsches Fernsehen (ZDF)</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3706766?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261217215200 +0100" stop="20261217220000 +0100" channel="M+ Thriller">
+  <programme start="20261217215300 +0100" stop="20261217220000 +0100" channel="M+ Thriller">
     <title lang="es">El inmortal (extras) (T3): Ep.2 Los personajes (2026)</title>
     <desc lang="es">Making of | No recomendado para menores de dieciséis años | *3.0/5
 · El reparto y los directores de &quot;El inmortal&quot; indagan en las claves de la serie sobre el clan de Los Miami, el desarrollo de los personajes y el proceso de rodaje.</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4477887"/>
   </programme>
-  <programme start="20261217220000 +0100" stop="20261218001600 +0100" channel="M+ Thriller">
+  <programme start="20261217220000 +0100" stop="20261218001700 +0100" channel="M+ Thriller">
     <title lang="es">Mystic River (2003)</title>
     <desc lang="es">Drama | No recomendado para menores de dieciséis años | *3.7/5
 · En un barrio de Boston, a finales de la década de 1970, los niños Jimmy Markum, Dave Boyle y Sean Devine juegan al 'hockey' en la calle. De pronto, un coche ocupado por dos hombres se para delante de ellos y obliga a uno de los niños a subir al vehículo.
@@ -475,7 +306,7 @@
 · Productora: Warner Bros. Pictures, Malpaso Productions, Warner Bros</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3885564?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261217001600 +0100" stop="20261217020600 +0100" channel="M+ Thriller">
+  <programme start="20261217001700 +0100" stop="20261217020700 +0100" channel="M+ Thriller">
     <title lang="es">Relay (2024)</title>
     <desc lang="es">Thriller | No recomendado para menores de doce años | *3.3/5
 · Sarah tiene en su poder pruebas de que la empresa biotecnológica en la que trabajaba oculta información sobre los peligros de uno de sus productos. Acosada por la compañía, ahora solo quiere devolver los documentos y prometer que nunca difundirá nada.
@@ -488,7 +319,7 @@
 · Productora: Black Bear, Thunder Road Pictures</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4441599?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261217020600 +0100" stop="20261217043000 +0100" channel="M+ Thriller">
+  <programme start="20261217020700 +0100" stop="20261217043100 +0100" channel="M+ Thriller">
     <title lang="es">El código Da Vinci (2006)</title>
     <desc lang="es">Thriller | No recomendado para menores de doce años | *3.6/5
 · El catedrático y experto en simbología religiosa Robert Langdon recibe una llamada en plena noche para que acuda al Museo del Louvre. Allí le muestran el cadáver de un eminente conservador de arte cuyo cuerpo aparece rodeado de extraños símbolos.
@@ -501,202 +332,179 @@
 · Productora: Columbia Pictures, Imagine Entertainment, Skylark Productions, Columbia Pictures Corporation</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4047304?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261215050300 +0100" stop="20261215061400 +0100" channel="M+ Navidad">
-    <title lang="es">Elegí un mal día para ser cómico (2026)</title>
-    <desc lang="es">Entretenimiento | No recomendado para menores de dieciséis años | *3.5/5
-· Héctor de Miguel reúne a ocho grandes humoristas para revelar sus experiencias más divertidas y surrealistas encima de un escenario y fuera de él. Anécdotas 100% reales que descubren la cara menos conocida de la vida de un cómico.
-· País: España
-· Presenta: Héctor de Miguel</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4520775?od[]=Z1V:MORIG3_V"/>
+  <programme start="20261218043100 +0100" stop="20261218062500 +0100" channel="M+ Thriller">
+    <title lang="es">The International: Dinero en la sombra (2009)</title>
+    <desc lang="es">Thriller | No recomendado para menores de dieciséis años | *3.1/5
+· Un agente de la Interpol y una ayudante del fiscal de Manhattan intentan desmantelar un grave caso de corrupción que afecta a una de las entidades bancarias más poderosas. La tenacidad de la pareja terminará poniendo sus vidas en peligro.
+· País: Alemania, EE.UU, Francia y R.U
+· Director: Tom Tykwer
+· Reparto: Clive Owen, Naomi Watts, Armin Mueller-Stahl, Ulrich Thomsen, Brian F. O'Byrne, Haluk Bilginer, Patrick Baladi, Fabrice Scott, Jay Villiers, Michel Voletti
+· Guion: Eric Singer
+· Música: Tom Tykwer, Johnny Klimek, Reinhold Heil
+· Producción: Charles Roven, Richard Suckle, Lloyd Phillips
+· Productora: Columbia Pictures, Relativity Media, Atlas Entertainment</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3816922?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261215061400 +0100" stop="20261215075500 +0100" channel="M+ Navidad">
-    <title lang="es">El amigo inesperado (2025)</title>
-    <desc lang="es">Comedia | No recomendado para menores de doce años | *3.1/5
-· Un imitador en paro acepta hacerse pasar por un famoso escritor saturado de llamadas para responder por él al teléfono. Pero el juego se vuelve peligroso cuando empieza a tomar decisiones en nombre de un hombre cuya vida parece mucho mejor que la suya.
-· País: Francia
-· Director: Fabienne Godet
-· Reparto: Salif Cissé, Denis Podalydès, Aure Atika, Manon Clavel, Ismaël Sy Savané, Harrison Arevalo, Jade Phan-Gia
-· Guion: Fabienne Godet
-· Producción: Bertrand Faivre
-· Productora: France Télévisions</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4486753?od[]=Z1V:MM3_V"/>
+  <programme start="20261218062500 +0100" stop="20261218073500 +0100" channel="M+ Thriller">
+    <title lang="es">Testigo accidental (1952)</title>
+    <desc lang="es">Thriller | No recomendado para menores de doce años | *3.3/5
+· Un duro detective debe proteger a la viuda de un chantajista que viaja hasta la Costa Oeste para testificar en un juicio.
+· País: EE.UU y Países Bajos
+· Director: Richard Fleischer
+· Reparto: Charles McGraw, Marie Windsor, Jacqueline White, Don Beddoe, Gordon Gebert
+· Guion: Earl Felton,Martin Goldsmith,Jack Leonard
+· Productora: RKO Radio Pictures Inc</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3886480?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261215075500 +0100" stop="20261215092500 +0100" channel="M+ Navidad">
-    <title lang="es">Pesadillas 2: Noche de Halloween (2018)</title>
-    <desc lang="es">Aventuras | No recomendado para menores de siete años | *3.4/5
-· Los jóvenes Sarah, Sonny y Sam encuentran en un viejo arcón un misterioso libro de la saga &quot;Pesadillas&quot; de R.L Stine cerrado con un candado... y cometen el error de abrirlo.
+  <programme start="20261218073500 +0100" stop="20261218091600 +0100" channel="M+ Thriller">
+    <title lang="es">Un simple accidente (2025)</title>
+    <desc lang="es">Thriller | No recomendado para menores de dieciséis años | *3.2/5
+· El empleado de un taller cree reconocer en un cliente al hombre que lo torturó en prisión, pero pronto surge la duda. Lo que empieza como un simple accidente desencadena una serie de consecuencias cada vez mayores.
+· País: EE.UU, Francia, Irán y Luxemburgo
+· Director: Jafar Panahi
+· Reparto: Vahid Mobasseri, Mariam Afshari, Ebrahim Azizi, Hadis Pakbaten, Majid Panahi
+· Guion: Jafar Panahi,Nader Saeivar
+· Producción: Jafar Panahi, Philippe Martin
+· Productora: Jafar Panahi Film Productions, Les Films Pelléas, Centre national du cinéma et de l'image animée (CNC)</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4452166?od[]=Z1V:MM3_V"/>
+  </programme>
+  <programme start="20261218091600 +0100" stop="20261218110200 +0100" channel="M+ Thriller">
+    <title lang="es">La criada (2010)</title>
+    <desc lang="es">Thriller | No recomendado para menores de dieciocho años | *3.0/5
+· Cuando Lee Eun Yi es contratada de sirvienta, Hoon, su jefe, queda inmediatamente prendado de ella y la convierte en su amante. Así comenzará una historia de rivalidades y cambios que sacudirá a todos y cada uno de los miembros de la familia.
+· País: Corea del Sur
+· Director: Im Sang-soo
+· Reparto: Lee Jung-jae, Youn Yuh-jung, Woo Seo, Seo-Hyun  Ahn, Moon So-ri
+· Guion: Im Sang-soo</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4444005?od[]=Z1V:MM3_V"/>
+  </programme>
+  <programme start="20261218110200 +0100" stop="20261218123300 +0100" channel="M+ Thriller">
+    <title lang="es">La astronauta (2025)</title>
+    <desc lang="es">Ciencia ficción | No recomendado para menores de doce años | *3.0/5
+· Tras regresar de su primera misión espacial, la astronauta Sam Walker queda bajo el cuidado de la NASA en una residencia de alta seguridad. Sin embargo, pronto comienzan a ocurrir sucesos inquietantes en la propiedad.
 · País: EE.UU
-· Director: Ari Sandel
-· Reparto: Wendi McLendon-Covey, Madison Iseman, Jeremy Ray Taylor, Caleel Harris, Chris Parnell, Ken Jeong, Shari Headley
-· Guion: Rob Lieber,Darren Lemke
-· Música: Dominic Lewis
-· Producción: Deborah Forte
-· Productora: Columbia Pictures Corporation</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3648293?od[]=Z1V:MM3_V"/>
+· Director: Jess Varley
+· Reparto: Kate Mara, Laurence Fishburne, Gabriel Luna, Ivana Milicevic, Macy Gray
+· Música: Jacques Brautbar
+· Producción: Eric B. Fleischman, Brad Fuller
+· Productora: Fifth Season, Wild Atlantic Pictures</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4449975?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261215092500 +0100" stop="20261215110500 +0100" channel="M+ Navidad">
-    <title lang="es">Una hija en Tokio (2024)</title>
-    <desc lang="es">Drama | No recomendado para menores de siete años | *3.2/5
-· Jay, un taxista francés en Tokio, lleva nueve años buscando a Lily, la hija que perdió tras su divorcio. Cuando está a punto de abandonar Japón y regresar a Francia, la joven sube por azar a su taxi, pero ella no le reconoce ni sospecha quién es.
-· País: Bélgica, EE.UU, Francia y Japón
-· Director: Guillaume Senez
-· Reparto: Roman Duris, Judith Chemla, Mei Cirne-Masuki, Yumi Narita, Patrick Descamps, Shin'nosuke Abe
-· Guion: Guillaume Senez
-· Música: Olivier Marguerit
-· Productora: Versus Production, France Télévisions, Centre national du cinéma et de l'image animée (CNC), Disney+</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4486749?od[]=Z1V:MM3_V"/>
-  </programme>
-  <programme start="20261215110500 +0100" stop="20261215115400 +0100" channel="M+ Navidad">
-    <title lang="es">Todas las... (T5): Ep.4 Invitados inesperados (2024)</title>
-    <desc lang="es">Comedia dramática | Apto para todos los públicos | *3.0/5
-· Tristan se adapta a la vida en Skeldale y conoce por fin a Richard Carmody con el que además tiene que compartir habitación. La señora Hall idea un plan para que congenien, enviándolos a localizar a una serpiente que anda suelta.
-· País: R.U
-· Director: Andy Hay, Stewart Svaasand, Jordan Hogg
-· Reparto: Samuel West, Nicholas Ralph, Anna Madeley, Rachel Shenton, Tony Pitts, Will Thorp
-· Guion: Jamie Crichton
-· Música: Alexandra Harwood</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratulaH/F4348683?od[]=Z1H:MM3_H"/>
-  </programme>
-  <programme start="20261215115400 +0100" stop="20261215124400 +0100" channel="M+ Navidad">
-    <title lang="es">Todas las... (T5): Ep.5 Vínculos de pareja (2024)</title>
-    <desc lang="es">Comedia dramática | Apto para todos los públicos | *3.0/5
-· Carmody recibe una oportunidad que no puede rechazar. La Sra. Hall y el Sr. Bosworth se enfrentan a una importante tarea como vigilantes cuya gestión provoca diferencias entre ellos. Siegfried y Carmody hablan sobre el amor y sus intereses románticos.
-· País: R.U
-· Director: Andy Hay, Stewart Svaasand, Jordan Hogg
-· Reparto: Samuel West, Nicholas Ralph, Anna Madeley, Rachel Shenton, Tony Pitts, Will Thorp
-· Guion: Jamie Crichton
-· Música: Alexandra Harwood</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratulaH/F4348707?od[]=Z1H:MM3_H"/>
-  </programme>
-  <programme start="20261215124400 +0100" stop="20261215130700 +0100" channel="M+ Navidad">
-    <title lang="es">One Zoo Three: Sonrisas sensacionales (2022)</title>
-    <desc lang="es">Naturaleza | Apto para todos los públicos | *3.0/5
-· Comienza un nuevo día y Cam está intentando sacarle la foto perfecta a su familia para el nuevo cartel del zoo. Para lucir una sonrisa perfecta, los animales también tienen que cuidarse la boca. Hoy la cosa va de dientes en el One, Zoo, Three.
-· País: R.U
-· Producción: Tim Duck</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratulaH/F4099646?od[]=Z1H:MM3_H"/>
-  </programme>
-  <programme start="20261215130700 +0100" stop="20261215133300 +0100" channel="M+ Navidad">
-    <title lang="es">One Zoo Three: Día de verduras (2022)</title>
-    <desc lang="es">Naturaleza | Apto para todos los públicos | *2.9/5
-· En el zoo One, zoo, three, la mayoría de los ochocientos animales en peligro de extinción también aman las frutas y verduras. En el día de las verduras, Cam descubre un vegetariano quisquilloso.
-· País: R.U
-· Producción: Tim Duck</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratulaH/F4099650?od[]=Z1H:MM3_H"/>
-  </programme>
-  <programme start="20261215133300 +0100" stop="20261215153200 +0100" channel="M+ Navidad">
-    <title lang="es">La red social (2010)</title>
-    <desc lang="es">Drama | No recomendado para menores de siete años | *3.3/5
-· Una noche de 2003, Mark Zuckerberg, alumno de Harvard y genio de la programación, se sienta ante su ordenador y comienza a desarrollar una nueva idea, un proyecto que pronto se convertirá en una red social global que revolucionará la comunicación.
+  <programme start="20261218123300 +0100" stop="20261218141400 +0100" channel="M+ Thriller">
+    <title lang="es">Encadenados (1946)</title>
+    <desc lang="es">Thriller | No recomendado para menores de doce años | *3.4/5
+· Un agente del gobierno norteamericano es el responsable de infiltrar a la hija de un espía nazi en una organización.
 · País: EE.UU
-· Director: David Fincher
-· Reparto: Jesse Eisenberg, Andrew Garfield, Justin Timberlake, Armie Hammer, Max Minghella, Rashida Jones, Rooney Mara
-· Guion: Aaron Sorkin
-· Música: Trent Reznor, Atticus Ross
-· Productora: Relativity Media</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3777658?od[]=Z1V:MM3_V"/>
+· Director: Alfred Hitchcock
+· Reparto: Ingrid Bergman, Cary Grant, Claude Rains, Reinhold Schünzel, Louis Calhern, Leopoldine Konstantin, Ivan Triesault, Madame Konstantin
+· Guion: Ben Hecht
+· Música: Roy Webb
+· Producción: Alfred Hitchcock, Barbara Keon</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4074384?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261215153200 +0100" stop="20261215173800 +0100" channel="M+ Navidad">
-    <title lang="es">El quinto elemento (1997)</title>
-    <desc lang="es">Ciencia ficción | No recomendado para menores de siete años | *4.1/5
-· En el año 2259 el mal llega a la Tierra con el objetivo de destruirla. Para ello contará con la ayuda de Zorg, cuya misión es destruir la única arma capaz de salvar a la Tierra y de la que sólo unos pocos tienen conocimiento: 'El quinto elemento'.
-· País: EE.UU y Francia
-· Director: Luc Besson
-· Reparto: Bruce Willis, Milla Jovovich, Gary Oldman, Ian Holm, Chris Tucker, Luke Perry, Brion James
-· Guion: Luc Besson,Robert Mark Kamen
-· Música: Eric Serra
-· Producción: Patrice Ledoux
-· Productora: Gaumont</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4514040"/>
-  </programme>
-  <programme start="20261215173800 +0100" stop="20261215185000 +0100" channel="M+ Navidad">
-    <title lang="es">Papá Panda (1972)</title>
-    <desc lang="es">Animación | Apto para todos los públicos | *3.0/5
-· Mimiko, una niña que vive con su abuela, enfrenta la soledad cuando esta se va de viaje. Al conocer a un panda pequeño y su padre, Papá Panda, se embarca en aventuras que exploran la amistad y los lazos familiares en un entorno cálido y divertido.
+  <programme start="20261218141400 +0100" stop="20261218155200 +0100" channel="M+ Thriller">
+    <title lang="es">Black Jack. El síndrome de Moira (1996)</title>
+    <desc lang="es">Animación para adultos | No recomendado para menores de doce años | *3.1/5
+· Un cirujano sin licencia, llamado Black Jack, realiza operaciones imposibles por grandes sumas. Su vida da un giro al enfrentar un desafío único que pone a prueba su habilidad y cuestiona los límites de la ciencia médica.
 · País: Japón
-· Director: Isao Takahata
-· Guion: Hayao Miyazaki
-· Producción: Shunzo Kato
-· Productora: Toho</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4487940?od[]=Z1V:MM3_V"/>
+· Director: Osamu Dezaki
+· Reparto: Akio Otsuka, Kikuko Inoue
+· Guion: Osamu Tezuka,Osamu Dezaki</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4484521?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261215185000 +0100" stop="20261215201200 +0100" channel="M+ Navidad">
-    <title lang="es">Astérix: El secreto de la poción mágica (2018)</title>
-    <desc lang="es">Animación | Especialmente recomendado para la infancia | *3.5/5
-· Tras sufrir una caída por trepar a los árboles en busca de los ingredientes para sus pociones, el druida Panorámix comienza a reflexionar: ha llegado la hora de jubilarse y buscar un sucesor apropiado.
+  <programme start="20261218155200 +0100" stop="20261218174300 +0100" channel="M+ Thriller">
+    <title lang="es">El asesino (The Killer) (1989)</title>
+    <desc lang="es">Acción | No recomendado para menores de dieciocho años | *3.1/5
+· Un policía y un asesino, ambos enamorados de una muchacha que ha quedado ciega, se unen para enfrentarse a unos gánsteres.
+· País: Hong Kong
+· Director: John Woo
+· Reparto: Chow Yun-Fat, Danny Lee, Sally Yeh, Chu Kong
+· Guion: John Woo
+· Música: Lowell Lowe
+· Productora: Golden Princess Film Production Limited, Film Workshop Co, Magnum</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4436357?od[]=Z1V:MM3_V"/>
+  </programme>
+  <programme start="20261218174300 +0100" stop="20261218193100 +0100" channel="M+ Thriller">
+    <title lang="es">Vida privada (2025)</title>
+    <desc lang="es">Thriller | No recomendado para menores de doce años | *3.1/5
+· Tras la muerte repentina de una de sus pacientes, Lilian Steiner, una psiquiatra de prestigio, está convencida de que fue asesinada y comienza una investigación privada.
 · País: Francia
-· Director: Alexandre Astier, Louis Clichy
-· Guion: René Goscinny,Albert Uderzo
-· Música: Philippe Rombi
-· Productora: M6 Studio</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3693774?od[]=Z1V:MM3_V"/>
+· Director: Rebecca Zlotowski
+· Reparto: Jodie Foster, Daniel Auteuil, Virginie Efira, Mathieu Amalric, Vincent Lacoste
+· Guion: Anne Berest
+· Música: Robin Coudert
+· Productora: Les Films Velvet</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4466825?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261215201200 +0100" stop="20261215220000 +0100" channel="M+ Navidad">
-    <title lang="es">Un amigo extraordinario (2019)</title>
-    <desc lang="es">Drama | No recomendado para menores de siete años | *2.8/5
-· En 1998 el periodista Lloyd Vogel, que se ha ganado mala fama profesional por sus hirientes artículos, recibe el encargo de entrevistar al adorado presentador de programas infantiles Fred Rogers, la única persona que ha aceptado que Vogel lo entreviste.
-· País: China y EE.UU
-· Director: Marielle Heller
-· Reparto: Tom Hanks, Matthew Rhys, Susan Kelechi Watson, Chris Cooper, Maryann Plunkett
-· Guion: Micah Fitzerman-Blue,Noah Harpster
-· Música: Nate Heller
-· Producción: Marc Turtletaub, Peter Saraf, Youree Henley, Leah Holzer
-· Productora: TriStar Pictures, Big Beach Films, Tencent Pictures</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3824835?od[]=Z1V:MM3_V"/>
+  <programme start="20261218193100 +0100" stop="20261218214600 +0100" channel="M+ Thriller">
+    <title lang="es">El Niño (2014)</title>
+    <desc lang="es">Acción | No recomendado para menores de dieciséis años | *3.4/5
+· Frontera sur de Europa. Dos continentes, tres países, 14 kilómetros... tierra de contrabando. Los agentes Jesús y Eva llevan dos años tras la pista de la principal red de narcotráfico que opera en la zona.
+· País: España y Francia
+· Director: Daniel Monzón
+· Reparto: Luis Tosar, Jesús Castro, Eduard Fernández, Sergi López, Bárbara Lennie, Ian McShane, Jesús Carroza, Moussa Maaskri
+· Guion: Daniel Monzón,Jorge Guerricaechevarría
+· Música: Roque Baños
+· Producción: Álvaro Augustín, Ghislain Barrois, Borja Pena, Edmon Roch, Javier Ugarte
+· Productora: Ikiru Films, Maestranza Films, StudioCanal, Telecinco Cinema, La Ferme! Productions</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4031744?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261215220000 +0100" stop="20261215233500 +0100" channel="M+ Navidad">
-    <title lang="es">Natacha, (casi) azafata de vuelo (2025)</title>
-    <desc lang="es">Comedia | No recomendado para menores de doce años | *3.0/5
-· Natacha sueña con ser azafata para escapar de las limitaciones sociales. Sin embargo, su primer vuelo se convierte en una accidentada aventura cuando se ve envuelta en una conspiración para recuperar la Mona Lisa de las manos de unos ladrones.
-· País: Bélgica y Francia
-· Director: Noémie Saglio
-· Reparto: Camille Lou, Vincent Dedienne, Didier Bourdon, Elsa Zylberstein, Antoine Gouy, Fabrice Luchini, Isabelle Adjani, Anne Charrier, Baptiste Lecaplain, Barbara Bolotner, Franz-Rudolf Lang, Anthony Audoux, Christophe Favre, Magdalena Malina
-· Guion: Noémie Saglio,Laurent Turner
-· Productora: TF1 Films Production, Pathé, Netflix</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4474425?od[]=Z1V:MM3_V"/>
+  <programme start="20261218214600 +0100" stop="20261218220000 +0100" channel="M+ Thriller">
+    <title lang="es">El inmortal (extras) (T3): Ep.1 Making Of (2026)</title>
+    <desc lang="es">Making of | No recomendado para menores de dieciséis años | *3.0/5
+· El reparto y los directores de &quot;El inmortal&quot; indagan en las claves de la serie sobre el clan de Los Miami, el desarrollo de los personajes y el proceso de rodaje.</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4477885"/>
   </programme>
-  <programme start="20261215233500 +0100" stop="20261216000200 +0100" channel="M+ Navidad">
-    <title lang="es">Leo Talks (T2): Tener pareja (2023)</title>
-    <desc lang="es">Humor | No recomendado para menores de doce años | *3.1/5
-· Leo Harlem recapacita sobre el tema de tener pareja. Unirte a alguien está sobrevalorado. Se puede ser feliz en pareja, sin duda, pero también se puede ser feliz estando soltero. Entonces, ¿por qué todo el mundo quiere emparejarse? Leo nos lo explica.
-· País: España
-· Presenta: Leo Harlem</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4119466?od[]=Z1V:MORIG3_V"/>
+  <programme start="20261218220000 +0100" stop="20261219002500 +0100" channel="M+ Thriller">
+    <title lang="es">El mago del Kremlin (2025)</title>
+    <desc lang="es">Thriller | No recomendado para menores de doce años | *3.4/5
+· En la Rusia postsoviética de los años 90, un ambicioso joven ligado a la televisión, se convierte en estratega invisible del Kremlin y ayuda a fabricar el relato que acompaña el ascenso de Putin entre propaganda, cinismo y control político.
+· País: EE.UU y Francia
+· Director: Olivier Assayas
+· Reparto: Paul Dano, Jude Law, Alicia Vikander, Jeffrey Wright, Magne Håvard Brekke, Tom Sturridge, Will Keen, Emmanuel Carrère
+· Guion: Olivier Assayas,David H. Pickering,Emmanuel Carrère
+· Producción: Sidonie Dumas, Olivier Delbosc
+· Productora: Gaumont, France 2 Cinéma, Canal+, France Télévisions, Centre national du cinéma et de l'image animée (CNC), Disney+</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4477115?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261215000200 +0100" stop="20261215014400 +0100" channel="M+ Navidad">
-    <title lang="es">El Mago Pop Lands in USA (2024)</title>
-    <desc lang="es">Sociedad | Apto para todos los públicos | *3.1/5
-· Antonio Díaz, más conocido como El Mago Pop, se embarca en la ambiciosa aventura de exportar su espectáculo “Nada Es Imposible” a Broadway. Este documental narra la aventura de su equipo, durante todo el proceso vivido en Estados Unidos.
-· País: EE.UU y España
-· Director: Victor Subirana
-· Reparto: Antonio Díaz Cascajosa</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4366960?od[]=Z1V:MM3_V"/>
+  <programme start="20261218002500 +0100" stop="20261218020300 +0100" channel="M+ Thriller">
+    <title lang="es">Headhunters (2011)</title>
+    <desc lang="es">Thriller | No recomendado para menores de dieciséis años | *3.4/5
+· Roger es el cazatalentos más exitoso de Noruega, está casado con Diana -la bella propietaria de una galería de arte- y posee una magnífica casa... pero lleva un tren de vida que no debería permitirse. Para conseguir ingresos extra, roba obras de arte.
+· País: Alemania, Dinamarca, Noruega y Suecia
+· Director: Morten Tyldum
+· Reparto: Aksel Hennie, Nikolaj Coster-Waldau, Baard Owe, Synnøve Macody Lund, Julie R. Ølgaard, Anjum Salwan, Eivind Sander, Daniel Bratterud, Torgrim Mellum Stene, Mattis Herman Nyquist, Martin Furulund, Kyrre Mosleth, Irina Eidsvold
+· Guion: Ulf Ryberg,Lars Gudmestad
+· Música: Jeppe Kaas, Trond Bjerknes
+· Producción: Asle Vatn, Marianne Gray
+· Productora: ARD Degeto Film, Asle Vatn, Mikael Wallen, Paul Røed, Nordisk Film, Yellow Bird Films AB, Friland A/S</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3663221?od[]=Z1V:MM3_V"/>
   </programme>
-  <programme start="20261215014400 +0100" stop="20261215032500 +0100" channel="M+ Navidad">
-    <title lang="es">Amanece en Samaná (2024)</title>
-    <desc lang="es">Comedia dramática | No recomendado para menores de doce años | *3.1/5
-· Dos parejas de amigos, Ale y Santi, Natalia y Mario, celebran con unas vacaciones en Samaná que llevan 20 años juntos. Una noche de fiesta, bajo los efectos del alcohol, Ale confiesa un secreto que está a punto de cambiarlo todo por arte de magia.
-· País: España y República Dominicana
-· Director: Rafa Cortés
-· Reparto: Luis Tosar, Luisa Mayol, Luis Zahera, Bárbara Santa-Cruz, Alfredo Castro, Charles Dance, Héctor Aníbal
-· Guion: Rafa Cortés,Jordi Galcerán,Marta Sánchez Guillén,Belén López Albert
-· Música: Nacho Mastretta
-· Producción: Rafa Cortés, Miguel González Familiar, Eduardo Jiménez, Nadine Rothschild, Inés Massa, Juan Sola
-· Productora: A Name Like This, Materia Cinema, Quexito Films, Movistar Plus+, Federation Spain</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4351339?od[]=Z1V:MM3_V"/>
-  </programme>
-  <programme start="20261215032500 +0100" stop="20261215045400 +0100" channel="M+ Navidad">
-    <title lang="es">El vuelo del navegante (1986)</title>
-    <desc lang="es">Ciencia ficción | Apto para todos los públicos | *3.1/5
-· En 1978, un niño que juega cerca de su casa se da un golpe y queda inconsciente. Ocho años después despierta, vuelve a su casa y empieza a ser perseguido por la NASA.
+  <programme start="20261218020300 +0100" stop="20261218033500 +0100" channel="M+ Thriller">
+    <title lang="es">Green Room (2015)</title>
+    <desc lang="es">Thriller | No recomendado para menores de dieciséis años | *3.4/5
+· Tras un desastroso bolo, la banda de punk rock &quot;The Ain't Rights&quot; es contratada para tocar en una sesión matinal de un club situado en un perdido paraje boscoso de Oregón.
 · País: EE.UU
-· Director: Randal Kleiser
-· Reparto: Sarah Jessica Parker, Jonathan Sanger, Howard Hesseman, Cliff De Young, Veronica Cartwright, Joey Cramer, Matt Adler, Paul Reubens, Robert Small, Albie Whitaker
-· Guion: Mark H. Baker,Michael Burton,Matt MacManus
-· Música: Alan Silvestri, John Farrar
-· Producción: Dimitri Villard, Robert Wald
-· Productora: Walt Disney Pictures, Producers Sales Organization  (PSO), New Star</desc>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4502173?od[]=Z1V:MM3_V"/>
+· Director: Jeremy Saulnier
+· Reparto: Anton Yelchin, Imogen Poots, Patrick Stewart, Alia Shawkat, Joe Cole, Callum Turner, Mark Webber, Eric Edelstein
+· Guion: Jeremy Saulnier
+· Música: Brooke Blair, Will Blair
+· Producción: Neil Kopp, Victor Moyens, Anish Savjani
+· Productora: Broad Green Pictures, Film Science</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4111637?od[]=Z1V:MM3_V"/>
+  </programme>
+  <programme start="20261218033500 +0100" stop="20261218051000 +0100" channel="M+ Thriller">
+    <title lang="es">Ava (2020)</title>
+    <desc lang="es">Thriller | No recomendado para menores de dieciséis años | *3.3/5
+· Ava es una eficaz asesina a sueldo con un pasado conflictivo y ciertas dudas sobre la legitimidad de algunos de sus encargos, lo que provoca que su trabajo sea puesto en duda por miembros de la organización para la que trabaja.
+· País: EE.UU
+· Director: Tate Taylor
+· Reparto: Jessica Chastain, Colin Farrell, John Malkovich, Common, Geena Davis, Jess Weixler, Joan Chen, Ioan Gruffudd, Diana Silvers
+· Guion: Matthew Newton
+· Música: Bear McCreary
+· Producción: Jessica Chastain, Dominic Rustam, Nicolas Chartier
+· Productora: Voltage Pictures, Freckle Films</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3870156?od[]=Z1V:MM3_V"/>
   </programme>
   <programme start="20261216045400 +0100" stop="20261216063300 +0100" channel="M+ Navidad">
     <title lang="es">La fiera de mi niña (1938)</title>
@@ -1127,5 +935,201 @@
 · Guion: Kenji Kamiyama
 · Música: Yôko Shimomura</desc>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3588329?od[]=Z1V:MM3_V"/>
+  </programme>
+  <programme start="20261218045500 +0100" stop="20261218063400 +0100" channel="M+ Navidad">
+    <title lang="es">Max Reload y los desintegradores abisales (2020)</title>
+    <desc lang="es">Fantástico | No recomendado para menores de doce años | *3.0/5
+· El empleado de una tienda de videojuegos se convierte en héroe involuntario tras desbloquear accidentalmente a una letal fuerza del mal en el cartucho de un juego antiguo.
+· País: EE.UU
+· Director: Scott Conditt, Jeremy Tremp
+· Reparto: Joey Morgan, Jesse Kove, Greg Grunberg, Kevin Smith, Martin Kove
+· Guion: Scott Conditt
+· Productora: CineForge Media</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3918623?od[]=Z1V:MM3_V"/>
+  </programme>
+  <programme start="20261218063400 +0100" stop="20261218080000 +0100" channel="M+ Navidad">
+    <title lang="es">Simbad y la princesa (1958)</title>
+    <desc lang="es">Aventuras | Apto para todos los públicos | *3.1/5
+· Simbad debe emprender un viaje para librar a su prometida de un hechizo que la ha reducido al tamaño de un pulgar.
+· País: EE.UU
+· Director: Nathan Juran
+· Reparto: Kerwin Mathews, Kathryn Grant, Richard Eyer, Torin Thatcher, Alec Mango
+· Guion: Kenneth Kolb
+· Música: Bernard Herrmann
+· Producción: Ray Harryhausen, Charles H. Schneer
+· Productora: Morningside Productions, Columbia Pictures</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3828235?od[]=Z1V:MM3_V"/>
+  </programme>
+  <programme start="20261218080000 +0100" stop="20261218093600 +0100" channel="M+ Navidad">
+    <title lang="es">El Gran Premio: a todo gas (2025)</title>
+    <desc lang="es">Animación | Especialmente recomendado para la infancia | *3.0/5
+· Edda vive por y para su gran sueño: participar en el Grand Prix de Europa. Ella y su padre gestionan un parque de atracciones que apenas sobrevive. Pero Edda sueña con convertirse en piloto de carreras.
+· País: Alemania
+· Director: Waldemar Fast
+· Reparto: Gemma Arterton, Thomas Brodie-Sangster, Hayley Atwell, Lenny Henry, Colin McFarlane, David Menkin, Joseph Balderrama
+· Guion: Kirstie Falkous,Jeffrey Hylton,John T. Reynolds,Ben-Alexander Safier,Joe Vitale,Greg Grabianski,Mark Oswin,Aydrea Walden
+· Música: Volker Bertelmann
+· Producción: Michael Mack
+· Productora: MACK Magic</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4438947?od[]=Z1V:MM3_V"/>
+  </programme>
+  <programme start="20261218093600 +0100" stop="20261218110200 +0100" channel="M+ Navidad">
+    <title lang="es">¡Piratas! (2012)</title>
+    <desc lang="es">Animación | Especialmente recomendado para la infancia | *3.1/5
+· El Capitán Pirata, al mando de una desaliñada e improvisada tripulación, tiene un único sueño: vencer a sus eternos rivales -Black Bellamy y Sablazo Liz- y conseguir el ansiado premio de Pirata del Año.
+· País: R.U
+· Director: Peter Lord, Jeff Newitt
+· Guion: Gideon Defoe
+· Música: Theodore Shapiro
+· Producción: Peter Lord, Julie Lockhart, David Sproxton
+· Productora: Aardman Animations, Sony Pictures Animation, Columbia Pictures</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3859393?od[]=Z1V:MM3_V"/>
+  </programme>
+  <programme start="20261218110200 +0100" stop="20261218115000 +0100" channel="M+ Navidad">
+    <title lang="es">Todas las... (T6): Ep.2 Perro viejo, trucos nuevos (2025)</title>
+    <desc lang="es">Comedia dramática | Apto para todos los públicos | *3.0/5
+· James está cansado de lidiar con las quejas de Richard mientras la Sra. Hall y Herriot se preguntan sobre Siegfried.
+· País: R.U
+· Director: Andy Hay, Stewart Svaasand, Jordan Hogg
+· Reparto: Samuel West, Anna Madeley, Nicholas Ralph, Rachel Shenton, Callum Woodhouse, Imogen Clawson, Tony Pitts
+· Guion: Jamie Crichton
+· Música: Alexandra Harwood</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratulaH/F4465921?od[]=Z1H:MM3_H"/>
+  </programme>
+  <programme start="20261218115000 +0100" stop="20261218124000 +0100" channel="M+ Navidad">
+    <title lang="es">Todas las... (T6): Ep.3 ¿Capitán Farnon? (2025)</title>
+    <desc lang="es">Comedia dramática | Apto para todos los públicos | *3.0/5
+· Tristan oculta sus sentimientos en un servicio religioso. Siegfried sigue posponiendo salir a beber con él. James anima a la señora Pumphrey sobre encontrarle una pareja a Tricki y organiza una cita con Helen.
+· País: R.U
+· Director: Andy Hay, Stewart Svaasand, Jordan Hogg
+· Reparto: Samuel West, Anna Madeley, Nicholas Ralph, Rachel Shenton, Callum Woodhouse, Imogen Clawson, Tony Pitts
+· Guion: Jamie Crichton
+· Música: Alexandra Harwood</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4465915?od[]=Z1V:MM3_V"/>
+  </programme>
+  <programme start="20261218124000 +0100" stop="20261218135000 +0100" channel="M+ Navidad">
+    <title lang="es">Elegí un mal día para ser cómico (2026)</title>
+    <desc lang="es">Entretenimiento | No recomendado para menores de dieciséis años | *3.5/5
+· Héctor de Miguel reúne a ocho grandes humoristas para revelar sus experiencias más divertidas y surrealistas encima de un escenario y fuera de él. Anécdotas 100% reales que descubren la cara menos conocida de la vida de un cómico.
+· País: España
+· Presenta: Héctor de Miguel</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4520775?od[]=Z1V:MORIG3_V"/>
+  </programme>
+  <programme start="20261218135000 +0100" stop="20261218152500 +0100" channel="M+ Navidad">
+    <title lang="es">Dios mío, ¿pero qué te hemos hecho? (2014)</title>
+    <desc lang="es">Comedia | Apto para todos los públicos | *3.8/5
+· Los Verneuil son un matrimonio de provincias tradicional. Las bodas de sus tres primeras hijas no han sido como soñaban y ahora tienen un yerno musulmán, otro judío y otro chino. Los Verneuil esperan que, al menos, su hija menor se case por la Iglesia.
+· País: Francia
+· Director: Philippe de Chauveron
+· Reparto: Christian Clavier, Chantal Lauby, Ary Abittan, Medi Sadoun, Frédéric Chau, Noom Diawara, Frédérique Bel, Julia Piaton
+· Guion: Philippe de Chauveron,Guy Laurent
+· Música: Marc Chouarain
+· Producción: Romain Rojtman
+· Productora: Les films du 24, TF1 Films Production, TF1 Droits Audiovisuels</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3803355?od[]=Z1V:MM3_V"/>
+  </programme>
+  <programme start="20261218152500 +0100" stop="20261218170200 +0100" channel="M+ Navidad">
+    <title lang="es">Dios mío, ¿pero qué te hemos hecho... ahora? (2019)</title>
+    <desc lang="es">Comedia | No recomendado para menores de siete años | *3.5/5
+· Claude y Marie se han acostumbrado a su multicultural familia, e incluso han aceptado viajar a los países de sus yernos. Pero las sorpresas que les deparan China, Israel, Argelia y Costa de Marfil no son nada comparadas con la que recibirán a la vuelta.
+· País: Francia
+· Director: Philippe de Chauveron
+· Reparto: Christian Clavier, Chantal Lauby, Ary Abittan, Medi Sadoun, Frédéric Chau, Noom Diawara, Frédérique Bel
+· Guion: Guy Laurent,Philippe de Chauveron
+· Música: Marc Chouarain
+· Productora: Les films du 24</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3818351?od[]=Z1V:MM3_V"/>
+  </programme>
+  <programme start="20261218170200 +0100" stop="20261218184000 +0100" channel="M+ Navidad">
+    <title lang="es">Dios mío, ¿pero qué nos has hecho? (2021)</title>
+    <desc lang="es">Comedia | No recomendado para menores de siete años | *3.3/5
+· Claude y Marie están a punto de cumplir 40 años de casados. Para celebrarlo, sus hijas quieren hacer una gran fiesta sorpresa... a la que las familias de sus respectivos maridos también están invitadas. Los líos y equívocos están servidos.
+· País: Bélgica y Francia
+· Director: Philippe de Chauveron
+· Reparto: Christian Clavier, Chantal Lauby, Ary Abittan, Medi Sadoun, Frédéric Chau, Noom Diawara, Frédérique Bel, Émilie Caen, Élodie Fontan, Alice David
+· Guion: Philippe de Chauveron,Guy Laurent
+· Música: Matthieu Gonet
+· Producción: Romain Rojtman
+· Productora: Les films du premier, Les films du 24</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4058808?od[]=Z1V:MM3_V"/>
+  </programme>
+  <programme start="20261218184000 +0100" stop="20261218201100 +0100" channel="M+ Navidad">
+    <title lang="es">Little Nicky (2000)</title>
+    <desc lang="es">Comedia | No recomendado para menores de siete años | *3.4/5
+· El menor de los tres hijos de Satán tiene que ir a Nueva York en busca de sus hermanos donde han decidido crear un &quot;infierno&quot;.
+· País: EE.UU
+· Director: Steven Brill
+· Reparto: Adam Sandler, Harvey Keitel, Patricia Arquette
+· Guion: Tim Herlihy,Steven Brill
+· Música: Teddy Castellucci</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4094098?od[]=Z1V:MM3_V"/>
+  </programme>
+  <programme start="20261218201100 +0100" stop="20261218220000 +0100" channel="M+ Navidad">
+    <title lang="es">Un monstruo viene a verme (2016)</title>
+    <desc lang="es">Drama | No recomendado para menores de doce años | *3.8/5
+· Esta historia empieza como tantas otras: con un chico demasiado mayor para ser un niño y demasiado joven para ser un hombre... y con una pesadilla.
+· País: EE.UU, España y R.U
+· Director: Juan Antonio Bayona
+· Reparto: Lewis MacDougall, Sigourney Weaver, Felicity Jones, Liam Neeson, Toby Kebbell, Ben Moor, Geraldine Chaplin, James Melville, Jennifer Lim, Oliver Steer, Dominic Boyle
+· Guion: Patrick Ness
+· Música: Fernando Velázquez
+· Producción: Belén Atienza
+· Productora: Apache Entertainment, Mediaset, Movistar+, La Trini, A Monster Calls, Participant Media, River Road Entertainment</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4031752?od[]=Z1V:MM3_V"/>
+  </programme>
+  <programme start="20261218220000 +0100" stop="20261219000200 +0100" channel="M+ Navidad">
+    <title lang="es">La invención de Hugo (2011)</title>
+    <desc lang="es">Aventuras | Apto para todos los públicos | *3.7/5
+· París, década de 1930. Hugo, un niño huérfano que vive en una estación de tren, aprendió de su padre y de su tío cómo arreglar relojes y otros artilugios. Ahora, la única cosa que le queda de su padre es un robot que funciona con una llave especial.
+· País: EE.UU, Francia y R.U
+· Director: Martin Scorsese
+· Reparto: Ben Kingsley, Sacha Baron Cohen, Asa Butterfield, Ray Winstone, Emily Mortimer, Chloë Grace Moretz, Christopher Lee, Helen McCrory, Frances de la Tour, Richard Griffiths, Michael Stuhlbarg, Jude Law
+· Guion: John Logan
+· Música: Howard Shore
+· Producción: Johnny Depp, Tim Headington, Graham King, Martin Scorsese
+· Productora: Infinitum Nihil, Paramount Pictures, GK Films</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3747782?od[]=Z1V:MM3_V"/>
+  </programme>
+  <programme start="20261218000200 +0100" stop="20261218005200 +0100" channel="M+ Navidad">
+    <title lang="es">El Gordo de Villamanín: El premio gordo (2026)</title>
+    <desc lang="es">Actualidad | No recomendado para menores de siete años
+· El 22 de diciembre de 2025 cae el Gordo de la Lotería en Villamanín, León. La comisión de fiestas del pueblo ha vendido el número premiado. Pero la alegría dura poco, han vendido 50 papeletas de más y ahora tienen que explicárselo a todo el mundo.
+· País: España
+· Director: Paula Palacios</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4523938"/>
+  </programme>
+  <programme start="20261218005200 +0100" stop="20261218011800 +0100" channel="M+ Navidad">
+    <title lang="es">Leo Talks (T2): La moda Foodie (2023)</title>
+    <desc lang="es">Humor | No recomendado para menores de doce años | *3.0/5
+· Comer era de las pocas cosas que se podía hacer bien sin tener ni idea. Ahora implica consultar la Michelín, TripAdvisor, Google... La culpa la tienen los foodies: aquellos que saben distinguir una gyoza, de un dumpling, de un wanton y de un dim sum.
+· País: España
+· Presenta: Leo Harlem</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4119466?od[]=Z1V:MORIG3_V"/>
+  </programme>
+  <programme start="20261218011800 +0100" stop="20261218040000 +0100" channel="M+ Navidad">
+    <title lang="es">Wicked (2024)</title>
+    <desc lang="es">Cine musical | Apto para todos los públicos | *3.7/5
+· Glinda y Elphaba están a punto de comenzar su etapa como aprendices de brujas en la elitista universidad de Shiz en la Tierra de Oz.
+· País: Canadá, EE.UU, Islandia, Japón y R.U
+· Director: Jon M. Chu
+· Reparto: Cynthia Erivo, Ariana Grande, Jonathan Bailey, Michelle Yeoh, Ethan Slater, Jeff Goldblum
+· Guion: Gregory Maguire,Stephen Schwartz,Winnie Holzman,Dana Fox
+· Música: John Powell, Stephen Schwartz
+· Producción: Marc Platt, David Stone (productor)
+· Productora: Universal Pictures, SKY Studios, Québec Production Services Tax Credit, Marc Platt Productions</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4351989?od[]=Z1V:MM3_V"/>
+  </programme>
+  <programme start="20261218040000 +0100" stop="20261218053000 +0100" channel="M+ Navidad">
+    <title lang="es">Un ángel pasó por Brooklyn (1957)</title>
+    <desc lang="es">Fantástico | Apto para todos los públicos | *3.0/5
+· Un malhumorado abogado neoyorquino administra un destartalado inmueble habitado por emigrantes italianos. Los cuales le odian.
+· País: España e Italia
+· Director: Ladislao Vajda
+· Reparto: Peter Ustinov, Pablito Calvo, Aroldo Tieri, Silvia Marco, Maurizio Arena, José Isbert
+· Guion: Ottavio Alessi,Gian Luigi Rondi,István Békeffy,José Santugini,Ugo Guerra,Ladislao Vajda
+· Música: Bruno Canfora
+· Producción: Ladislao Vajda
+· Productora: Falco Film, Chamartín Producciones y Distribuciones</desc>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3806695?od[]=Z1V:MM3_V"/>
   </programme>
 </tv>
